@@ -1,5 +1,10 @@
 import random
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 #adding a global constant 
 MAX_LINES = 3
 MAX_BET = 100
